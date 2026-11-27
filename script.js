@@ -1,6 +1,5 @@
-let x = 34;
-let y = 45;
+const app = ()=>{
+    console.log("Hello Js")
+}
 
-console.log(x + y)
-
-console.log("Hey there")
+app()
